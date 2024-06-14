@@ -6,10 +6,23 @@
 - Welches "wow" möchte man auslösen?
 
 > Welche Gemeinde baut die meisten Unfälle?
+
 > "Die gefährlichste Straße Deutschlands"
+
+> Freitag der 13?
+
+> Ist es Tagsüber oder Nachts gefährlicher?
+
+
+***
+
 
 ### Scope
 Möglichst Nordrhein-Westfalen, wenn es nicht anders geht beschränken wir uns auf größere Städte und Einzugsgebiete von allen Stakeholdern des Kurses
+
+
+***
+
 
 ### Architektur
 - Datenabruf & Transformation ggf. mit Python
