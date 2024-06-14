@@ -6,7 +6,6 @@
 - Welches "wow" möchte man auslösen?
 
 > Welche Gemeinde baut die meisten Unfälle?
-
 > "Die gefährlichste Straße Deutschlands"
 
 ### Scope
