@@ -12,7 +12,7 @@
 
 ### Architektur
 - Datenabruf & Transformation ggf. mit Python
-- Quellen für demografische Daten, Quelle für Wetterdaten, Quelle für Feiertage, 
+- Quellen für **demografische Daten**, Quelle für **Wetterdaten**, Quelle für **Feiertage**, Quelle für **Verkehrsfluss/Verkehrsandrang**
 - Ansonsten eine passende alternative API suchen
 
 - Sofern es geht in Power BI darstellen
