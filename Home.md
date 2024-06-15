@@ -1,7 +1,9 @@
 # Willkommen zur Wiki des Uni-Projekts "RoadMap"
 
-### [- Grobplanung](https://github.com/goekhan-klc/RoadMap/wiki/1.-Grobplanung)
+### 1. [- Grobplanung](https://github.com/goekhan-klc/RoadMap/wiki/Grobplanung)
 
-### [- Vorgehen](https://github.com/goekhan-klc/RoadMap/wiki/2.-Vorgehen)
+### 2. [- Vorgehen](https://github.com/goekhan-klc/RoadMap/wiki/Vorgehen)
 
-### [- Datenquellen](https://github.com/goekhan-klc/RoadMap/wiki/3.-Datenquellen)
+### 3. [- Erläuterungen](https://github.com/goekhan-klc/RoadMap/wiki/Erläuterungen)
+
+### [- Datenquellen](https://github.com/goekhan-klc/RoadMap/wiki/Datenquellen)
