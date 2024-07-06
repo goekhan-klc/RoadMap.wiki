@@ -6,6 +6,7 @@ Als wir die richtige Datenbank für unser Vorhaben gefunden haben, machten wir u
 -	Welche Fragen möchte man mit der Darstellung beantworten?
 -	Welches „Wow“ möchte man beim Publikum auslösen?
 - usw.
+
 Diese Grobplanung und unsere Ergebnisse bis dato stellten wir beim nächsten Zusammenkommen vor. Dabei konnte uns Herr Kruse noch einige Tipps mitgeben und auch ein paar kleine Gedankengänge austauschen, was uns zu neuen Fragen geführt hat, die wir mit unserem Dashboard beantworten wollen.
 Der nächste Punkt war der Auswahl der Architektur, wobei wir uns als erstes etwas uneinig waren. Wir konnten uns nicht festlegen auf Power BI oder eine Web-App-Darstellung. Aufgrund der Meinungsverschiedenheiten haben wir erstmal in beide Richtungen geforscht und uns etwas aufgeteilt. 
 Das nächste Problem kam auf uns zu: Die Datenbeschaffung. Es gab meist nur Gesamtdaten ohne örtlichen Bezug. Nach langer Suche und Durchforstung vieler Datenbanken, haben wir endlich die passenden Daten gefunden. Diese Daten mussten nun entpseudonymisiert werden (siehe beiliegende PDF).
