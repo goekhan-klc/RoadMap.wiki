@@ -2,7 +2,7 @@
 
 ### Heatmap mittels Mapbox-Element (/Plugin)
 
-* Radius: Dicke der Einziechnung pro datenpunkt
+* Radius: Dicke der Einziechnung pro Datenpunkt
 
 * Intesity: wie rot ein Datenpunkt sein soll
 
