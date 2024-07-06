@@ -2,6 +2,10 @@
 
 ### Heatmap mittels Mapbox-Element (/Plugin)
 
+* Suche nach Orten
+
+* Live-Verkehrssituation
+
 * Radius: Dicke der Einziechnung pro Datenpunkt
 
 * Intesity: wie rot ein Datenpunkt sein soll
