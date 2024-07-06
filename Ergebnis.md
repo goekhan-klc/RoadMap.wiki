@@ -1,12 +1,12 @@
-### Map
+## Map
 
-## Heatmap mittels Mapbox-Element (/Plugin)
+### Heatmap mittels Mapbox-Element (/Plugin)
 
 * Radius: Dicke der Einziechnung pro datenpunkt
 
 * Intesity: wie rot ein Datenpunkt sein soll
 
-## Filterfunktion
+### Filterfunktion
 
 * Nach Monat
 
@@ -14,8 +14,10 @@
 
 * Nach Jahr 
 
-## Weitere Infos
+### Weitere Infos
 
 * Art der Beteiligten (Auto, Fahrrad, ...)
 
 * Durchschnittstemperatur nach Monat -> wie kalt/warm
+
+## Details
