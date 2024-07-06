@@ -18,6 +18,8 @@
 
 * Art der Beteiligten (Auto, Fahrrad, ...)
 
+* Anzahl der ausgewählten Unfälle
+
 * Durchschnittstemperatur nach Monat -> wie kalt/warm
 
 ## Details
