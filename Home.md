@@ -19,3 +19,11 @@ dasfdfgsdgsdr
 ### [Ergebnis und Erkenntnisse](https://github.com/goekhan-klc/RoadMap/wiki/Ergebnis-&-Erkenntnisse)
 
 ### [Review](https://github.com/goekhan-klc/RoadMap/wiki/Review)
+
+## Temporäre Seiten (müssen noch in die anderen verwörstet werden)
+
+### [Grobplanung](https://github.com/goekhan-klc/RoadMap/wiki/Grobplanung)
+
+### [Struktur der Doku (Diese Seite wird gelö](https://github.com/goekhan-klc/RoadMap/wiki/Struktur-der-Doku-(Diese-Seite-wird-gel%C3%B6scht))
+
+### [Erläuterungen](https://github.com/goekhan-klc/RoadMap/wiki/Erl%C3%A4uterungen)
