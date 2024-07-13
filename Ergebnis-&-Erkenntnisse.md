@@ -26,4 +26,16 @@
 
 * Durchschnittstemperatur nach Monat -> wie kalt/warm
 
-## Details
+* Straßenzustand
+
+* Unfallfolge (Grad der Verletzungen)
+
+## Details (Subject to refactor?)
+
+* Anzahl Verkehrstote nach Art der Beteiligten
+
+* Anzahl der Unfälle nach Ursache
+
+* Anzahl der Unfälle nach Unfallart
+
+* Anzahl Verkehrstote
