@@ -1,13 +1,11 @@
-- Aufgabenstellung
+- Aufgabenstellung (Kurz)
 
 - Ideen & Umsetzungsvorschläge
 
-- Technologie & Realisierbarkeit
+- Technologie (Also der Auswahlprozess) & Daten(quellen)
 
-- Daten & Quellen
+- Transformations- und Konsolidierungsprozess der Daten
 
-- Transformation & Konsolidierung
+- Das Ergebnis & Erkenntnisse 
 
-- Visualisierung & Erkenntnisse
-
-- Review & Ergebnisse
+- Kurzer Review
