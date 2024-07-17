@@ -1,1 +1,1 @@
-.
+Anschließend folgte die Konsolidierung aller Daten aus allen Jahren mit der Harmonisierung der Datentypen. Bspw. wurden die Datenbank-Spalten aus 2018 mit denen aus 2022 zusammengeführt. Als die Daten fertig aufbereitet und angepasst waren, konnten diese in die Map des Dashboards eingefügt werden. Daraufhin wurde die Heatmap angepasst und Beziehungen wurden erstellt. Zum Beispiel wurden die Wetterdaten in Beziehung zu den Unfalldaten gesetzt, um festzustellen, ob bspw. es bei schlechtem Wetter mehr Unfälle gibt, usw.
