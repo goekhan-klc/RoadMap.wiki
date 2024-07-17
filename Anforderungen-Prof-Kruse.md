@@ -36,9 +36,7 @@ miq)
 
 
  Fazit / Zusammenfassung und Lessons learned 
+
 Die Dokumentation erfolgt in Form eines Projektlogbuches z. B. in Wiki-ähnlichem Formats. Es sind 
-nur geringe formale Anforderung zur erfüllen. Beispielsweise können die oben adressierten inhaltli
-chen Aspekte durchaus in Form von Screenshots aus z. B. GitHub-Sichten, Discord-traces (z. B. Aus
-züge aus Chats, geteilten Bildschirmen), implementierte Datenbankschemata, Code-Sequenzen etc. 
-bestehen. Darüber hinaus sollte das Projektlogbuch zentrale / richtungsweisen konzeptuelle und im
-plementierungstechnische Entscheidungen nachvollziehbar machen. 
+nur geringe formale Anforderung zur erfüllen. Beispielsweise können die oben adressierten inhaltlichen Aspekte durchaus in Form von Screenshots aus z. B. GitHub-Sichten, Discord-traces (z. B. Auszüge aus Chats, geteilten Bildschirmen), implementierte Datenbankschemata, Code-Sequenzen etc. 
+bestehen. Darüber hinaus sollte das Projektlogbuch zentrale / richtungsweisen konzeptuelle und implementierungstechnische Entscheidungen nachvollziehbar machen. 
