@@ -3,12 +3,14 @@ A: Dokumentationsanforderungen
 Inhaltlich sollte die Projekt- bzw. Produktdokumentation die folgenden Aspekte beinhalten: (= Glie
 derungsleitfaden für Abschlusspräsentation / Aufbau GitHub-Repository) 
 
- Kurzcharakterisierung der untersuchten Domäne (= welcher Realitätsabschnitt wird abgebil
+##  Kurzcharakterisierung der untersuchten Domäne 
+(= welcher Realitätsabschnitt wird abgebil
 det, welche zentralen Entscheidungssituationen / Fragestellungen sollen durch ein Dash
 board abgedeckt werden, welchen Entscheidungsbedarf hat die Zielgruppen (bzw. welche 
 Rollen werden adressiert) 
 
- Inhaltliche und technologische Charakterisierung der Prozess- und Datenlogik. Dazu zählen 
+##  Inhaltliche und technologische Charakterisierung der Prozess- und Datenlogik. 
+Dazu zählen 
 Aspekte wie:  
 - Relevante Stamm-/Bewegungsdaten (Art-/Umfang) 
 - Relevante Bewegungsdaten, ggf. spezielle Domänenobjekte 
@@ -16,10 +18,9 @@ Aspekte wie:
 der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeinerung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt das persistieren der Daten, Informationen zu Datenqualität) 
 - Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
 
-
-
- Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
-dungen (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
+##  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
+dungen 
+(z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
 Implementierung) 
 
  Nutzung von kollaborativen Werkzeugen / (z. B. GitHub, GitLab, Plattformen wie Discord, 
@@ -28,7 +29,7 @@ scheidungen / Zwischenschritte etc.). Diese sind essentielles Ergebnis und werde
 Notenfindung herangezogen. (=> ein eigener, textueller Projektabschlussbericht ist nicht er
 forderlich) 
 
- Visualisierung und Implementierung des Dashboards 
+##  Visualisierung und Implementierung des Dashboards 
 - Z. B. erste Skizze in Form eines Mock-ups (z. B. mit Tools wie Figma / Claritee / Balsa
 miq) 
 - Dashboard-Implementierung in gewählter Technologie 
@@ -36,7 +37,7 @@ miq)
 (mit Bezug zu Entscheidungsbedarf bestimmter Nutzerrollen (vgl. oben) 
 
 
- Fazit / Zusammenfassung und Lessons learned 
+##  Fazit / Zusammenfassung und Lessons learned 
 
 Die Dokumentation erfolgt in Form eines Projektlogbuches z. B. in Wiki-ähnlichem Formats. Es sind 
 nur geringe formale Anforderung zur erfüllen. Beispielsweise können die oben adressierten inhaltlichen Aspekte durchaus in Form von Screenshots aus z. B. GitHub-Sichten, Discord-traces (z. B. Auszüge aus Chats, geteilten Bildschirmen), implementierte Datenbankschemata, Code-Sequenzen etc. 
