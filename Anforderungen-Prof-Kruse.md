@@ -16,6 +16,9 @@ Aspekte wie:
 der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeinerung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt das persistieren der Daten, Informationen zu Datenqualität) 
 - Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
 
+![image](https://github.com/user-attachments/assets/04b22b0e-c1de-44a4-bf0e-e18ebd4cea25)
+
+
 
  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
 dungen (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
