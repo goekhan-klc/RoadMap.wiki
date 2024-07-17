@@ -1,4 +1,4 @@
-Anfängliche Entscheidungsfindung:
+Entscheidungsfindung im Laufe des Projektes:
 
 - Welches Thema? Politik, Migation, Verkehr, Fußball, Autos, Gesellschaftliche Themen, Diskutable Themen
 - Welche Technologie? Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc)
