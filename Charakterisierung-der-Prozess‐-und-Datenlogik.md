@@ -1,12 +1,18 @@
-### Konsolidierung
+## Transformation
 - txt und csv Format -> vereinheitlichung
-- Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl)
-- Daten aller Jahre in einer Datei zusammengefasst (teils unterschiedliche Strukturen!)
 - Datentypen harmonisiert
-- Im dashboard: Relation zu Wetterdaten
-- Problem: Stadt war nicht angegeben, nur Bundesländer, Regierungsbezirke, kreise und gemeinden
+- Teils unterschiedliche Strukturen der Jahre vereinheitlicht
+
+## Konsolidierung
+- Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl), durch Hilfstabellen "entschlüsselt"
+- Daten aller Jahre in einer Datei zusammengefasst (2018-2022)
+  - Aufgrund der hohen Datenmenge lange Wartezeiten bei Excel
+- Im dashboard: Relation der Unfalldaten zu Wetterdaten
+- Große Datenmenge für 2023 zwischenzeitlich dazugekommen, aufgenommen
+- Excel-Fehler wegen Dateigröße -> Jahre 2018 und 2019 entfernt
 
 ### Problem Gemeindeschlüssel
+- Problem: Stadt nicht angegeben, nur Bundesländer, Regierungsbezirke, kreise und gemeinden
 - Gemeindeschlüssel besteht aus Bundesländer, Regierungsbezirke, kreise und gemeinden
 - "Standardmetrik", daher auf Herunterbruch bis auf Gemeindeebene gehofft
 - Gemeindeschlüssel muss Gemeinde/Kreis zugeordnet werden
@@ -16,10 +22,6 @@
 - aufwendiger Umbau der Tabellenstrukturen
 - letztlich Umstieg auf Kreiscodes aufgrund der Komplexität
 - dadurch recht wenig Transformationsaufwand und Herunterbruch auf Kreisebene
-
-### Neue Daten
-- Daten für 2023 zwischenzeitlich dazugekommen
-- große Menge, aufgrund von Dimensionsgründen (Excel-Fehler) Jahre 2018, 2019 entfernt
 
 -------------
 
