@@ -16,8 +16,6 @@ Aspekte wie:
 der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeinerung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt das persistieren der Daten, Informationen zu Datenqualität) 
 - Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
 
-![image](https://github.com/user-attachments/assets/04b22b0e-c1de-44a4-bf0e-e18ebd4cea25)
-
 
 
  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
@@ -43,3 +41,6 @@ miq)
 Die Dokumentation erfolgt in Form eines Projektlogbuches z. B. in Wiki-ähnlichem Formats. Es sind 
 nur geringe formale Anforderung zur erfüllen. Beispielsweise können die oben adressierten inhaltlichen Aspekte durchaus in Form von Screenshots aus z. B. GitHub-Sichten, Discord-traces (z. B. Auszüge aus Chats, geteilten Bildschirmen), implementierte Datenbankschemata, Code-Sequenzen etc. 
 bestehen. Darüber hinaus sollte das Projektlogbuch zentrale / richtungsweisen konzeptuelle und implementierungstechnische Entscheidungen nachvollziehbar machen. 
+
+
+![image](https://github.com/user-attachments/assets/04b22b0e-c1de-44a4-bf0e-e18ebd4cea25)
