@@ -1,1 +1,5 @@
-.
+- Wie wollen wir die Daten darstellen?
+- Was will man den anderen zeigen?
+- Welche Fragen möchte man mit der Darstellung beantworten?
+- Welches „Wow“ möchte man beim Publikum auslösen?
+- usw.
