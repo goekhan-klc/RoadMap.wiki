@@ -10,7 +10,7 @@
 
 - [Implementierung des Dashboards​](https://github.com/goekhan-klc/RoadMap/wiki/Visualisierung-und-Implementierung-des-Dashboards)
 
-- Fazit​
+- [Fazit​](https://github.com/goekhan-klc/RoadMap/wiki/Fazit)
 ----------
 
 ## [Vorgehen](https://github.com/goekhan-klc/RoadMap/wiki/Vorgehen)
