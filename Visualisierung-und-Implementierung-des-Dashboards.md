@@ -24,17 +24,18 @@ ___
 
 * Intesity: wie rot ein Datenpunkt sein soll
 
-### Filterfunktion
+### Filterdimensionen
 
-* Nach Monat
+* Zeitlich (Jahre, Monate, Wochentage, Stunden)
 
-* Nach Stunde
+* Geographisch (Koordinaten, Städte über den Kreiscode [Eigenentwicklung])
 
-* Nach Jahr 
+* Unfallbeteiligte (Auto, LKW, Motorrad, Fahrrad, Fußgänger, Sonstige)
+
+* Art und Folge (Tod, Schwerverletzt, Leichtverletzt)
 
 ### Weitere Infos
 
-* Art der Beteiligten (Auto, Fahrrad, ...)
 
 * Anzahl der ausgewählten Unfälle
 
