@@ -26,3 +26,12 @@ Da die Gemeindeschlüssel eine zu hohe Komplexität und zu hohen Aufwand mit sic
 ![image](https://github.com/user-attachments/assets/7590f941-85de-4683-ba55-a15e7630a833)
 
 Inzwischen wurden auch die Unfalldaten für das Jahr 2023 veröffentlicht. Wir haben uns dazu entschlossen diese ebenfalls zu verwenden und noch nachträglich einzuarbeiten. Dafür mussten die Daten nun gleichermaßen transformiert und angeglichen werden, was ebenfalls ein aufwendiger Prozess war.
+Da mit dem Hinzufügen des letzten Jahres die Quantität der Daten weiter gestiegen ist und die Tabelle mittlerweile über 1,2 Millionen Einträge hatte, haben wir uns dazu entschieden die ältesten Jahre (2018 und 2019) aus Dimensionsgründen zu entfernen.
+
+Nun galt es wieder der Arbeit innerhalb des Dashboards. Das Anzeigen einiger Meta-Informationen, wie zum Beispiel Unfallart, Tageszeit und Straßenverhältnisse wurden eingepflegt. Des Weiteren wurden visuelle Felder eingebaut, um die Informationen besser zu veranschaulichen. Zwischendurch probierten wir verschiedene Kombinationen von Metriken aus, um die für uns optimal passende herauszufiltern.
+
+Letztlich wurde die Detailseite mit Suchfunktion für Städte eingefügt. Dort kann man sich Informationen zu z.B. seiner Stadt anzeigen lassen.
+
+Die größten Probleme während der Umsetzung waren Folgende:
+- Transformation der Gemeindecodes, da diese umständlich aufgebaut sind
+- Datenmenge bzw. Datengröße, daher wurde die Datei zum Schluss wieder in eine CSV-Datei umgewandelt und somit wurde die Dateigröße halbiert
