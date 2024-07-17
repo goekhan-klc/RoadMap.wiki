@@ -7,3 +7,5 @@ Die Daten wurden anschließend mit allen geteilt und die Experimentierphase fing
 Nun fingen wir also alle 3 an uns mit Power-BI auseinanderzusetzen und probierten uns alle ein wenig rum. Zwischendurch brainstormten wir immer wieder, um noch weitere mögliche interessante Datenpunkte zu erschließen.
 
 Als nächstes waren wir auf der Suche nach einem Add-on für Power-BI, welches Heatmaps schön und verständlich erstellen kann. Als wir dieses Tool gefunden hatten, mussten als nächstes die Daten daran angepasst werden.
+
+Im nächsten Schritt wurden Schieberegler erstellt, welche der Datenkontrolle und Filtermöglichkeiten dienen. Zudem galt es die Intensität der Heatmap einstellbar zu machen, um die Leitfrage beantworten zu können, welches die "gefährlichste Straße" bzw. der "gefährlichste Verkehrspunkt" Deutschlands ist.
