@@ -1,4 +1,7 @@
-### genutzte APIs
+## Datenstruktur
+
+
+## genutzte APIs
 
 - https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
 - https://www-genesis.destatis.de/genesis/online?sequenz=statistikTabellen&selectionname=46241#abreadcrumb
@@ -12,11 +15,11 @@
 
 ## Konsolidierung
 - Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl), durch Hilfstabellen "entschlüsselt"
-- Daten aller Jahre in einer Datei zusammengefasst (2019-2022)
+- Daten aller Jahre in einer Datei zusammengefasst (2018-2022)
   - Aufgrund der hohen Datenmenge lange Wartezeiten bei Excel
 - Im dashboard: Relation der Unfalldaten zu Wetterdaten
 - Große Datenmenge für 2023 zwischenzeitlich dazugekommen, aufgenommen
-- Excel-Fehler wegen Dateigröße -> Jahr 2019 entfernt
+- Excel-Fehler wegen Dateigröße -> Jahre 2018, 2019 entfernt
 
 ### Problem Gemeindeschlüssel
 - Problem: Stadt nicht angegeben, nur Bundesländer, Regierungsbezirke, kreise und gemeinden
