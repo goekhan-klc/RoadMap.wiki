@@ -1,5 +1,25 @@
 ## Datenstruktur
-
+![image](https://github.com/user-attachments/assets/def706c7-4b78-4419-a8d2-915f0f046b2d)
+- Ortsdaten
+  - Geografische Koordinaten
+  - Linref-Koordinaten (nicht von Power BI unterstützt)
+  - Land-Code
+  - Regierungsbezirk-Code
+  - Kreis-Code
+  - Gemeinde-Code
+- Zeitdaten
+  - Jahr
+  - Monat
+  - Stunde
+  - Wochentag
+  - (Kein Tag!)
+- Unfallverhältnisse
+  - Unfallart
+  - Unfalltyp1 (Unterschied zu Unfallart?)
+  - Lichtverhältnisse
+  - Straßenzustand
+- Unfallteilnehmen
+  - true-false-Werte, weche Arten von Verkehrsteilnehmern beteiligt sind
 
 ## genutzte APIs
 
