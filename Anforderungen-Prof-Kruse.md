@@ -2,6 +2,7 @@ A: Dokumentationsanforderungen
 
 Inhaltlich sollte die Projekt- bzw. Produktdokumentation die folgenden Aspekte beinhalten: (= Glie
 derungsleitfaden für Abschlusspräsentation / Aufbau GitHub-Repository) 
+
  Kurzcharakterisierung der untersuchten Domäne (= welcher Realitätsabschnitt wird abgebil
 det, welche zentralen Entscheidungssituationen / Fragestellungen sollen durch ein Dash
 board abgedeckt werden, welchen Entscheidungsbedarf hat die Zielgruppen (bzw. welche 
@@ -19,17 +20,21 @@ der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeine
  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
 dungen (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
 Implementierung) 
+
  Nutzung von kollaborativen Werkzeugen / (z. B. GitHub, GitLab, Plattformen wie Discord, 
 Mural, Miro, Notion zur Projekt-/Produktdokumentation (=> Projektlogbuch / Design-Ent
 scheidungen / Zwischenschritte etc.). Diese sind essentielles Ergebnis und werden bei der 
 Notenfindung herangezogen. (=> ein eigener, textueller Projektabschlussbericht ist nicht er
 forderlich) 
+
  Visualisierung und Implementierung des Dashboards 
-o Z. B. erste Skizze in Form eines Mock-ups (z. B. mit Tools wie Figma / Claritee / Balsa
+- Z. B. erste Skizze in Form eines Mock-ups (z. B. mit Tools wie Figma / Claritee / Balsa
 miq) 
-o Dashboard-Implementierung in gewählter Technologie 
-o Erläuterungen (=> Nachvollziehbarkeit herstellen) zu komplexen Visualisierungen 
+- Dashboard-Implementierung in gewählter Technologie 
+- Erläuterungen (=> Nachvollziehbarkeit herstellen) zu komplexen Visualisierungen 
 (mit Bezug zu Entscheidungsbedarf bestimmter Nutzerrollen (vgl. oben) 
+
+
  Fazit / Zusammenfassung und Lessons learned 
 Die Dokumentation erfolgt in Form eines Projektlogbuches z. B. in Wiki-ähnlichem Formats. Es sind 
 nur geringe formale Anforderung zur erfüllen. Beispielsweise können die oben adressierten inhaltli
