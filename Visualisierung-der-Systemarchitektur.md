@@ -1,3 +1,7 @@
 Der nächste Punkt war der Auswahl der Architektur, wobei wir uns als erstes etwas uneinig waren. Wir konnten uns nicht festlegen auf Power BI oder eine Web-App-Darstellung. Aufgrund der Meinungsverschiedenheiten haben wir erstmal in beide Richtungen geforscht und uns etwas aufgeteilt.
 
 Das nächste Problem kam auf uns zu: Die Datenbeschaffung. Es gab meist nur Gesamtdaten ohne örtlichen Bezug. Nach langer Suche und Durchforstung vieler Datenbanken, haben wir endlich die passenden Daten gefunden. Diese Daten mussten nun entpseudonymisiert werden (siehe beiliegende PDF).
+
+Die Daten wurden anschließend mit allen geteilt und die Experimentierphase fing nun an. Luis und Leon versuchten sich mit Power BI und Gökhan schaute was mit einer eigenen Web-App möglich ist. Nachdem Gökhan sich dort ein wenig versucht hatte und wir gemeinsam nochmal validiert haben, kamen wir zu dem Schluss, dass uns für eine eigene Web-App das Know-how und auch die Zeit fehlt. Zwar hatten einige schon Erfahrungen mit Python, aber bspw. nicht mit grafana, pandas, potlib oder auch mapbox.
+
+Nun fingen wir also alle 3 an uns mit Power-BI auseinanderzusetzen und probierten uns alle ein wenig rum. Zwischendurch brainstormten wir immer wieder, um noch weitere mögliche interessante Datenpunkte zu erschließen.
