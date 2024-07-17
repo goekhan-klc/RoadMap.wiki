@@ -9,3 +9,7 @@ Nun fingen wir also alle 3 an uns mit Power-BI auseinanderzusetzen und probierte
 Als nächstes waren wir auf der Suche nach einem Add-on für Power-BI, welches Heatmaps schön und verständlich erstellen kann. Als wir dieses Tool gefunden hatten, mussten als nächstes die Daten daran angepasst werden.
 
 Im nächsten Schritt wurden Schieberegler erstellt, welche der Datenkontrolle und Filtermöglichkeiten dienen. Zudem galt es die Intensität der Heatmap einstellbar zu machen, um die Leitfrage beantworten zu können, welches die "gefährlichste Straße" bzw. der "gefährlichste Verkehrspunkt" Deutschlands ist.
+
+Nun galt es wieder der Arbeit innerhalb des Dashboards. Das Anzeigen einiger Meta-Informationen, wie zum Beispiel Unfallart, Tageszeit und Straßenverhältnisse wurden eingepflegt. Des Weiteren wurden visuelle Felder eingebaut, um die Informationen besser zu veranschaulichen. Zwischendurch probierten wir verschiedene Kombinationen von Metriken aus, um die für uns optimal passende herauszufiltern.
+
+Letztlich wurde die Detailseite mit Suchfunktion für Städte eingefügt. Dort kann man sich Informationen zu z.B. seiner Stadt anzeigen lassen.
