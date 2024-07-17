@@ -30,7 +30,7 @@
 
 * Unfallfolge (Grad der Verletzungen)
 
-## Details (Subject to refactor?)
+## Details
 
 * Anzahl Verkehrstote nach Art der Beteiligten
 
