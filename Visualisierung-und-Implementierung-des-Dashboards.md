@@ -1,3 +1,17 @@
+## Aufbau über die Zeit
+
+-Also der Aufbau hat sich über die Zeit sehr stark verändert
+- dabei hatten wir zu anfangs alles auf einer Übersichtsseite und später alles deutlich strukturierter (vor allem nach Art des Informationsgehalts)
+- Welcome - Einstiegsbild mit Verlinkungen und Erläuterungen
+- RoadMap - Die Kartenansicht und Filteroptionen
+- CitySearch - Die Suche für Städte mit einigen Kennzahlen und Darstellung
+- DaytimeGraph - einige Metriken und grafen zum Zeitpunkt des Unfalls
+- WeatherGraph - einige Metriken und grafen zum Wetter des Unfallzeitpunkts
+- SafetyGraph - einige Metriken zu Fragen bezogen zur Sicherheit von Städten, Unfallhäufigkeiten, Folgen und Ursachen von Unfällen
+- Chat - ggf. noch ein Chat um mit den Daten zu interagieren (optional nach aufwand)
+
+___
+
 ## Map
 
 ### Heatmap mittels Mapbox-Element (/Plugin)
