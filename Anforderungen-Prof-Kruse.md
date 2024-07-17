@@ -3,13 +3,13 @@ A: Dokumentationsanforderungen
 Inhaltlich sollte die Projekt- bzw. Produktdokumentation die folgenden Aspekte beinhalten: (= Glie
 derungsleitfaden für Abschlusspräsentation / Aufbau GitHub-Repository) 
 
-##  Kurzcharakterisierung der untersuchten Domäne 
+## Kurzcharakterisierung der untersuchten Domäne 
 (= welcher Realitätsabschnitt wird abgebil
 det, welche zentralen Entscheidungssituationen / Fragestellungen sollen durch ein Dash
 board abgedeckt werden, welchen Entscheidungsbedarf hat die Zielgruppen (bzw. welche 
 Rollen werden adressiert) 
 
-##  Inhaltliche und technologische Charakterisierung der Prozess- und Datenlogik. 
+## Inhaltliche und technologische Charakterisierung der Prozess- und Datenlogik. 
 Dazu zählen 
 Aspekte wie:  
 - Relevante Stamm-/Bewegungsdaten (Art-/Umfang) 
@@ -18,18 +18,19 @@ Aspekte wie:
 der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeinerung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt das persistieren der Daten, Informationen zu Datenqualität) 
 - Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
 
-##  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
+## Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
 dungen 
 (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
 Implementierung) 
 
- Nutzung von kollaborativen Werkzeugen / (z. B. GitHub, GitLab, Plattformen wie Discord, 
+## Nutzung von kollaborativen Werkzeugen 
+/ (z. B. GitHub, GitLab, Plattformen wie Discord, 
 Mural, Miro, Notion zur Projekt-/Produktdokumentation (=> Projektlogbuch / Design-Ent
 scheidungen / Zwischenschritte etc.). Diese sind essentielles Ergebnis und werden bei der 
 Notenfindung herangezogen. (=> ein eigener, textueller Projektabschlussbericht ist nicht er
 forderlich) 
 
-##  Visualisierung und Implementierung des Dashboards 
+## Visualisierung und Implementierung des Dashboards 
 - Z. B. erste Skizze in Form eines Mock-ups (z. B. mit Tools wie Figma / Claritee / Balsa
 miq) 
 - Dashboard-Implementierung in gewählter Technologie 
