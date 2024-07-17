@@ -1,3 +1,28 @@
+### Konsolidierung
+- txt und csv Format -> vereinheitlichung
+- Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl)
+- Daten aller Jahre in einer Datei zusammengefasst (teils unterschiedliche Strukturen!)
+- Datentypen harmonisiert
+- Im dashboard: Relation zu Wetterdaten
+- Problem: Stadt war nicht angegeben, nur Bundesländer, Regierungsbezirke, kreise und gemeinden
+
+### Problem Gemeindeschlüssel
+- Gemeindeschlüssel besteht aus Bundesländer, Regierungsbezirke, kreise und gemeinden
+- "Standardmetrik", daher auf Herunterbruch bis auf Gemeindeebene gehofft
+- Gemeindeschlüssel muss Gemeinde/Kreis zugeordnet werden
+- Format nicht in allen Tabellen gleich
+- letztlich ca. 6 Mio. Transformationen für das Matching
+- lange Wartezeiten in Excel
+- aufwendiger Umbau der Tabellenstrukturen
+- letztlich Umstieg auf Kreiscodes aufgrund der Komplexität
+- dadurch recht wenig Transformationsaufwand und Herunterbruch auf Kreisebene
+
+### Neue Daten
+- Daten für 2023 zwischenzeitlich dazugekommen
+- große Menge, aufgrund von Dimensionsgründen (Excel-Fehler) Jahre 2018, 2019 entfernt
+
+-------------
+
 Anschließend folgte die Konsolidierung aller Daten aus allen Jahren mit der Harmonisierung der Datentypen. Bspw. wurden die Datenbank-Spalten aus 2018 mit denen aus 2022 zusammengeführt. Als die Daten fertig aufbereitet und angepasst waren, konnten diese in die Map des Dashboards eingefügt werden. Daraufhin wurde die Heatmap angepasst und Beziehungen wurden erstellt. Zum Beispiel wurden die Wetterdaten in Beziehung zu den Unfalldaten gesetzt, um festzustellen, ob bspw. es bei schlechtem Wetter mehr Unfälle gibt, usw.
 
 Nun lag der Fokus auf dem Matching der Gemeindeschlüssel an die Städte. Dies verfolgt den Zweck eine 2. Detailseite anzulegen, in welcher man deutlich mehr Informationen, besonders auf einen bestimmten Ort anzeigen kann. Dazu mussten wir zunächst einmal herausfinden, wie der Gemeindeschlüssel überhaupt funktioniert. Dies war anfänglich etwas komplizierter als gedacht, da diese sich teilweise von Tabelle zu Tabelle unterschieden. Als die Lösung gefunden war, war erst Einiges an Transformation notwendig, um den Pattern der Gemeindeschlüssel mit der Datenbank der Gemeinden zu matchen. Es waren insgesamt ca. 6 Millionen(!) Änderungen notwendig. Dies musste in Teilstücken geschehen (6*1 Millionen Einträge) und war verbunden mit sehr langen Wartezeiten in Excel. Um den Anforderungen aller Bundesländer zu entsprechen, war ein aufwendiger Umbau der Tabellenstrukturen von Nöten.
