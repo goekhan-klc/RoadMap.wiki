@@ -6,4 +6,4 @@ Da die Gemeindeschlüssel eine zu hohe Komplexität und zu hohen Aufwand mit sic
 
 ![image](https://github.com/user-attachments/assets/ab3549a1-3c1e-46b2-87b3-c7707402a7bd)
 
-
+Inzwischen wurden auch die Unfalldaten für das Jahr 2023 veröffentlicht. Wir haben uns dazu entschlossen diese ebenfalls zu verwenden und noch nachträglich einzuarbeiten. Dafür mussten die Daten nun gleichermaßen transformiert und angeglichen werden, was ebenfalls ein aufwendiger Prozess war. Da mit dem Hinzufügen des letzten Jahres die Quantität der Daten weiter gestiegen ist und die Tabelle mittlerweile über 1,2 Millionen Einträge hatte, haben wir uns dazu entschieden die ältesten Jahre (2018 und 2019) aus Dimensionsgründen zu entfernen.
