@@ -1,3 +1,9 @@
+## Relevante Stamm-/Bewegungsdaten (Art/Umfang)
+
+## Relevante Bewegungsdaten
+
+## Methodik der Datengenerierung / Bereitstellung
+
 ## Transformation
 - txt und csv Format -> vereinheitlichung
 - Datentypen harmonisiert
