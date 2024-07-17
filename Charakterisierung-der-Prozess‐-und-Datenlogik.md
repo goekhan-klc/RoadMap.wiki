@@ -1,9 +1,3 @@
-## Relevante Stamm-/Bewegungsdaten (Art/Umfang)
-
-## Relevante Bewegungsdaten
-
-## Methodik der Datengenerierung / Bereitstellung
-
 ### genutzte APIs
 
 - https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
