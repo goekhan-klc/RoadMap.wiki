@@ -14,10 +14,12 @@ Als wir uns einig waren, welches Thema wir behandeln und welche Daten wir verarb
 - Welches „Wow“ möchte man beim Publikum auslösen?
 - usw.
 
-
+___
 - Gesteuert wurde das Projekt primär über Discord, mithilfe eines agilen Kanban-boards in GitHub Projects.
 - Sprint-Meetings wurden in Discord veranstaltet, um gewisse Aufgabenpakete abzuarbeiten
 - Die Projektorga bestand aus 2 Teams:
 1. Implementierung & Projektleitung - Gökhan
 2. Brainstorming, Dokumentation & sonstiges Projektmanagement - Leon & Luis
+
+
 Über Besprechungen und Kanban haben wir uns gegenseitig auf dem neuesten Stand gehalten. Da Gökhan der einzige mit Power BI ist, hat dieser primär an den Daten und dem Aufbau des Dashboards gearbeitet, wobei Leon & Luis dazu Input gegeben haben, sich Metriken ausgedacht haben und währenddessen alles dokumentiert haben.
