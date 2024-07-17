@@ -18,23 +18,25 @@
 
 ## Konsolidierung
 - Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl), durch Hilfstabellen "entschlüsselt"
-- Daten aller Jahre in einer Datei zusammengefasst (2018-2022)
+- Daten aller Jahre in einer Datei zusammengefasst (2019-2022)
   - Aufgrund der hohen Datenmenge lange Wartezeiten bei Excel
 - Im dashboard: Relation der Unfalldaten zu Wetterdaten
 - Große Datenmenge für 2023 zwischenzeitlich dazugekommen, aufgenommen
-- Excel-Fehler wegen Dateigröße -> Jahre 2018 und 2019 entfernt
+- Excel-Fehler wegen Dateigröße -> Jahr 2019 entfernt
 
 ### Problem Gemeindeschlüssel
 - Problem: Stadt nicht angegeben, nur Bundesländer, Regierungsbezirke, kreise und gemeinden
 - Gemeindeschlüssel besteht aus Bundesländer, Regierungsbezirke, kreise und gemeinden
-- "Standardmetrik", daher auf Herunterbruch bis auf Gemeindeebene gehofft
-- Gemeindeschlüssel muss Gemeinde/Kreis zugeordnet werden
-- Format nicht in allen Tabellen gleich
-- letztlich ca. 6 Mio. Transformationen für das Matching
-- lange Wartezeiten in Excel
-- aufwendiger Umbau der Tabellenstrukturen
+- "Standardmetrik"
+  - Tabelle für Zuordnungen schon vorhanden
+  - daher auf Herunterbruch bis auf Gemeindeebene gehofft
+- Probleme:
+  - Format nicht in allen Tabellen gleich
+  - letztlich ca. 6 Mio. Transformationen für das Matching
+  - sehr lange Wartezeiten in Excel
+  - aufwendiger Umbau der Tabellenstrukturen
 - letztlich Umstieg auf Kreiscodes aufgrund der Komplexität
-- dadurch recht wenig Transformationsaufwand und Herunterbruch auf Kreisebene
+  - recht wenig Transformationsaufwand und Herunterbruch auf Kreisebene
 
 -------------
 
