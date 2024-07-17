@@ -1,3 +1,14 @@
+Folgende Meilensteine waren Teil des Projekts:
+
+- Brainstorming über das Thema des Projekts
+- Kick-Off und Debatte über gewählte Technologien und Entscheidung über verwendete Technologien
+- Installation PowerBI, Erstellung Git-Repo, Erstellung Discord, Erstellung OneDrive-Ordner
+- Fertige Struktur für den Aufbau des Power-BI Dashboards und mögliche Metriken
+- Vollständige Datenkonsolidierung, Datentransformation & Datenbereinigung
+- Implementierung des Dashboards
+- Abschließen der Dokumentation
+- Abschließen der Präsentation
+
 Entscheidungsfindung im Laufe des Projektes:
 
 - Welches Thema? Politik, Migration, Verkehr, Fußball, Autos, Gesellschaftliche Themen, Diskutable Themen
