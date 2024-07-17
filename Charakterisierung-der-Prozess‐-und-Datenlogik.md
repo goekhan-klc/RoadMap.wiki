@@ -4,6 +4,13 @@
 
 ## Methodik der Datengenerierung / Bereitstellung
 
+### genutzte APIs
+
+- https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
+- https://www-genesis.destatis.de/genesis/online?sequenz=statistikTabellen&selectionname=46241#abreadcrumb
+- https://www-genesis.destatis.de/genesis//online?operation=table&code=46241-0006&bypass=true&levelindex=0&levelid=1718349020886#abreadcrumb
+- https://unfallatlas.statistikportal.de/
+
 ## Transformation
 - txt und csv Format -> vereinheitlichung
 - Datentypen harmonisiert
