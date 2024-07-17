@@ -1,20 +1,21 @@
 A: Dokumentationsanforderungen 
+
 Inhaltlich sollte die Projekt- bzw. Produktdokumentation die folgenden Aspekte beinhalten: (= Glie
 derungsleitfaden für Abschlusspräsentation / Aufbau GitHub-Repository) 
  Kurzcharakterisierung der untersuchten Domäne (= welcher Realitätsabschnitt wird abgebil
 det, welche zentralen Entscheidungssituationen / Fragestellungen sollen durch ein Dash
 board abgedeckt werden, welchen Entscheidungsbedarf hat die Zielgruppen (bzw. welche 
 Rollen werden adressiert) 
+
  Inhaltliche und technologische Charakterisierung der Prozess- und Datenlogik. Dazu zählen 
 Aspekte wie:  
-o Relevante Stamm-/Bewegungsdaten (Art-/Umfang) 
-o Relevante Bewegungsdaten, ggf. spezielle Domänenobjekte 
-o Methodik der Datengenerierung / Bereitstellung gem. ETL-Prinzip (d. h: ggf. Skripte 
-der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeine
-rung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden 
-durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt 
-das persistieren der Daten, Informationen zu Datenqualität) 
-o Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
+- Relevante Stamm-/Bewegungsdaten (Art-/Umfang) 
+- Relevante Bewegungsdaten, ggf. spezielle Domänenobjekte 
+- Methodik der Datengenerierung / Bereitstellung gem. ETL-Prinzip (d. h: ggf. Skripte 
+der Datengenerierung, Dokumentation der genutzten APIs, Vorgehen der „Verfeinerung der Rohdaten / Datenmanipulationen (z. B. welche Parsing Operationen wurden durchgeführt und wie, welche Datenbereinigungen/Transformationen, wie erfolgt das persistieren der Daten, Informationen zu Datenqualität) 
+- Darstellung der Datenbasis in einem ER-Diagramm o.ä. 
+
+
  Visualisierung der technischen Systemarchitektur / technische Implementierungsentschei
 dungen (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site 
 Implementierung) 
