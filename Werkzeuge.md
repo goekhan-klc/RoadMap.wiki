@@ -1,10 +1,10 @@
 ## Techologien
-### Dashboard: powerbi
+### Dashboard: Power BI
 - Map-Plugin
 - Search-Plugin
 ### Webquellen
 - .csv dateien
-### Gen AI für input
+### Gen AI für Input
 
 ## Kommunikation
 - Discord
