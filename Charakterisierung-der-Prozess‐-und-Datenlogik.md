@@ -29,15 +29,15 @@
 - https://unfallatlas.statistikportal.de/
 
 ## Transformation
-- txt und csv Format -> vereinheitlichung
+- txt und csv Format -> Vereinheitlichung
 - Datentypen harmonisiert
 - Teils unterschiedliche Strukturen der Jahre vereinheitlicht
 
 ## Konsolidierung
-- Pseudonomisierte Daten (z.B. Unfallkategorie als Zahl), durch Hilfstabellen "entschlüsselt"
+- Pseudonymisierte Daten (z.B. Unfallkategorie als Zahl), durch Hilfstabellen "entschlüsselt"
 - Daten aller Jahre in einer Datei zusammengefasst (2018-2022)
   - Aufgrund der hohen Datenmenge lange Wartezeiten bei Excel
-- Im dashboard: Relation der Unfalldaten zu Wetterdaten
+- Im Dashboard: Relation der Unfalldaten zu Wetterdaten
 - Große Datenmenge für 2023 zwischenzeitlich dazugekommen, aufgenommen
 - Excel-Fehler wegen Dateigröße -> Jahre 2018, 2019 entfernt
 
@@ -54,6 +54,11 @@
   - aufwendiger Umbau der Tabellenstrukturen
 - letztlich Umstieg auf Kreiscodes aufgrund der Komplexität
   - recht wenig Transformationsaufwand und Herunterbruch auf Kreisebene
+
+## Entscheidungen
+- Welche Datenquelle? Statistikportal der Länder oder Statistisches Bundesamt? Datenqualität?
+- Excel oder CSV? CSV Dateien hatten eingeschränkte transfomationsmöglichkeiten, Excel-Dateien aber sehr große Dateigrößen, daher CSV (Ausgangsformat) -> Excel (Konsolidieren & Transformieren)-> CSV (Größe & Rechenaufwand reduzieren)
+- Datenbank oder Datei? Ausgangsformat waren CSV-Dateien, daher wäre es sinnlos gewesen, über eine Millionen Einträge in eine Datenbank zu friemeln. natürlich wären Datebankoperationen, z.b. in SQL entspannter und kontrollierter gewesen, aber letztlich konnte man in Excel auch ganz gut experimentieren
 
 -------------
 
