@@ -7,11 +7,11 @@
 ### Gen AI für input
 
 ## Kommunikation
-### Discord
+- Discord
 
 ## Filesharing
-### Zunächst GitHub
-### Später onedrive aufgrund großer Dateien
+- Zunächst GitHub
+- Später onedrive aufgrund großer Dateien
 
 ## Projektmanagement
 ### Discord
