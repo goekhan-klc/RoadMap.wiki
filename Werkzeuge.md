@@ -4,6 +4,8 @@
 - Search-Plugin
 ### Webquellen
 - .csv dateien
+### Datenkonsolidierung und Manipulation
+- Microsoft Office Calc
 ### Gen AI für Input
 
 ## Kommunikation
