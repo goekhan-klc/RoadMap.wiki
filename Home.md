@@ -8,7 +8,7 @@
 
 - [Implementierung des Dashboards​](https://github.com/goekhan-klc/RoadMap/wiki/Visualisierung-und-Implementierung-des-Dashboards)
 
-- [Fazit / Erkenntnisse / Probleme​](https://github.com/goekhan-klc/RoadMap/wiki/Fazit)
+- [Fazit / Erkenntnisse / Probleme](https://github.com/goekhan-klc/RoadMap/wiki/Fazit---Probleme---Erkenntnisse)
 ----------
 
 ## [Anforderungen Prof Kruse](https://github.com/goekhan-klc/RoadMap/wiki/Anforderungen-Prof-Kruse)
