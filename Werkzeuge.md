@@ -1,6 +1,6 @@
 ## Techologien
 ### Dashboard: Power BI
-- Map-Plugin
+- Map-Plugin (Inklusive MapBox-API)
 - Search-Plugin
 ### Webquellen
 - .csv dateien
