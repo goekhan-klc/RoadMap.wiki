@@ -45,7 +45,8 @@
 ## Datenlogik & Relationen
 ![image](https://github.com/user-attachments/assets/5c57bf1c-7aa9-4774-82f6-c6b74693e7b3)
 
-- den Parameter "Jahr" als einheitliche Vergleichsgrundlage zwischen den Sichten
+- die P-ABC Tabellen sind jeweils die entpseudonymisierten Werte für die Unfallattribute
+- das "Jahr" als einheitliche Vergleichsgrundlage zwischen den Sichten
 
 
 ## Das Gemeindeschlüssel-Problem
