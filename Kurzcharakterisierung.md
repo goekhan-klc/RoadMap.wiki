@@ -2,7 +2,9 @@
 Unfalldaten in Deutschland:
 - Zeit
 - Ort
+- Beteiligte
 - Art
+- Ursache?
 
 ## Abgedeckte Fragestellungen
 - Welche(r) Ort/Kreis/Straße ist am gefährlichsten/sichersten?
