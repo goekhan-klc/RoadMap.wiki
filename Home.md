@@ -16,5 +16,5 @@
 
 <br />
 
-[➤ Fazit, Erkenntnisse & Probleme](https://github.com/goekhan-klc/RoadMap/wiki/Fazit-,-Probleme--&-Erkenntnisse)
+[➤ Herausforderungen, Erkenntnisse & Fazit](https://github.com/goekhan-klc/RoadMap/wiki/Herausforderungen,-Erkenntnisse-&-Fazit)
 
