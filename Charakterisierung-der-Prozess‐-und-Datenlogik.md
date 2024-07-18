@@ -47,9 +47,13 @@
 - Relationen:
 
 ## Das Gemeindeschlüssel-Problem
-- Problem: Stadt als Primärbeziehung zum Ort des Unfalls wurde nicht angegeben, nur die Angabe über das Bundesland, der Regierungsbezirk, der Kreis und der Gemeinde, in welchem es geschehen ist.
-
-- Diese Angabe spiegelt quasi den "Gemeindeschlüssel", eine Identifikationsmöglichkeit für Orte auf Bundesebene. Das Problem hierbei war nur, dass die Orte zu weit unterteilt wurden, und eine Suche daher erschweren würden, da man teilweise auf Stadtteilebene suchen konnte. Darüber hinaus würden die Daten verfälscht werden, da die Daten aus den Kreisen nur über die Gemeinden suchbar wären (Beispiel: Ich suche nach Bocholt und erhalte dafür die Daten - nun suche ich nach Borken und merke, dass die Daten aus Bocholt fehlen, da Borken der Kreis von Bocholt ist)
+### Problem: 
+- Stadt als Primärbeziehung zum Ort des Unfalls wurde nicht angegeben 
+- nur Angabe über das Bundesland, den Regierungsbezirk, den Kreis und die Gemeinde, in welchem es geschehen ist
+- Diese Angabe spiegelt quasi den "Gemeindeschlüssel", eine Identifikationsmöglichkeit für Orte auf Bundesebene 
+- Zu weite Unterteilung, teilweise Suche auf Stadtteilebene -> viel zu fein
+- Zusätzlich Verfälschung der Daten, da Daten aus den Kreisen nur über Gemeinden suchbar wären
+(Beispiel: Ich suche nach Bocholt und erhalte dafür die Daten - nun suche ich nach Borken und merke, dass die Daten aus Bocholt fehlen, da Borken der Kreis von Bocholt ist)
 ![image](https://github.com/user-attachments/assets/ab3549a1-3c1e-46b2-87b3-c7707402a7bd)
 
 - Das Ziel war also: über die Zusammenfassung des Gemeindeschlüssels auf eine fest Länge (Kreisebene) immer auf die Stadt oder den Kreis zu schließen.
