@@ -22,7 +22,7 @@
   - Anzahl der Treffer
   - Anteile der Beteiligten Verkehrsteilnehmer
 
-![image](https://github.com/user-attachments/assets/fa178258-4663-41ed-84b7-aca69d0a9135)
+![image](https://github.com/user-attachments/assets/2c9779aa-ca86-4f79-94cb-982d21acb3b1)
 
 ### CitySearch - Die Suche für Städte mit einigen Kennzahlen und Darstellung
 - Suche nach Kreis/Kreisfreier Stadt/Stadtstaat
@@ -34,7 +34,7 @@
   - Angefahrene Menschen
   - Verkehrstote
 
-![image](https://github.com/user-attachments/assets/86c490e9-cc40-4a04-97ee-d71c7524699c)
+![image](https://github.com/user-attachments/assets/e9e8ec6c-d5e0-42b3-981d-06dad8258695)
 
 ### DaytimeGraph - einige Metriken und Graphen zum Zeitpunkt des Unfalls
 - Graph zeigt Anzahl der Unfälle nach Uhrzeit an
