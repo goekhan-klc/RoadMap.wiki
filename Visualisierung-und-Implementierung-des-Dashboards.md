@@ -63,3 +63,21 @@
 ![image](https://github.com/user-attachments/assets/4a7a0a27-9d87-4666-95ab-c772d57dccb5)
 
 ### Chat - ggf. noch ein Chat um mit den Daten zu interagieren (optional nach aufwand)
+
+
+### Visualisierung Heatmap
+
+- Suche nach passendem Add-on -> schöne und verständliche Darstellung Hauptmerkmale
+- Passendes Add-on gefunden
+- Anpassung der Daten
+
+
+### Darstellung der Informationen
+
+- Arbeit innerhalb des Dashboards
+- Anzeigen der Meta-Informationen
+- -> Unfallart
+- -> Tageszeit
+- -> Straßenverhältnisse
+- Einbindung visueller Felder (bessere Veranschaulichung der Informationen)
+- Ausprobieren verschiedener Kombinationen von Metriken, um die für uns optimal passende herauszufiltern
