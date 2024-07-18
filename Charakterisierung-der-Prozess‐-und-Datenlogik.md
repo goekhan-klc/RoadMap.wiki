@@ -55,6 +55,8 @@
 - Zu weite Unterteilung, teilweise Suche auf Stadtteilebene -> viel zu fein
 - Zusätzlich Verfälschung der Daten, da Daten aus den Kreisen nur über Gemeinden suchbar wären
   - (Beispiel: Ich suche nach Bocholt und erhalte dafür die Daten - nun suche ich nach Borken und merke, dass die Daten aus Bocholt fehlen, da Borken der Kreis von Bocholt ist)
+
+### Aufbau Gemeindeschlüssel
 ![image](https://github.com/user-attachments/assets/ab3549a1-3c1e-46b2-87b3-c7707402a7bd)
 
 - Das Ziel war also: über die Zusammenfassung des Gemeindeschlüssels auf eine fest Länge (Kreisebene), also immer auf die Stadt oder den Kreis zu schließen.
