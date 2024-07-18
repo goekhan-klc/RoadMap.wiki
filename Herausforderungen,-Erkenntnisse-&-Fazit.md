@@ -21,8 +21,11 @@
 - Unterschiedliche Arbeitszeiten -> Terminfindung schwierig
 - lecker Bierchen
 
-## Erkenntnisse
+## Erkenntnisse die wir gesammelt haben
 
 - Meist nur lange genug Suchen und Nachdenken, um Lösung zu finden oder Workaround zu erschaffen -> Zeit einsetzen
 - Communication is Key -> Durch kleinere Absprachen und Sprint-Meetings haben wir uns gegenseitig abgeholt und auf den neuesten Stand gebracht; so konnten wir immer effizient weiterarbeiten und wussten, was der Stand der anderen ist
 - Arbeitsaufteilung war nicht ganz gleich, allerdings ging es zwingend nicht anders und so war es am produktivsten; Gökhan gab den meisten Input mit dem Dashboard und Luis & Leon haben so gut es geht versucht ihn zu unterstützen und ihn abzufangen
+
+
+## Allgemeines Fazit des Projektteams
