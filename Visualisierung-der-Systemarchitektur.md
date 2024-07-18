@@ -1,7 +1,7 @@
 ## Auswahl der Architektur
 
 - Welche Technologie? Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc) 
-- Da Meinungsverschiedenheiten erst einmal in beide Richtungen geforscht / Aufteilung
+-- Da Meinungsverschiedenheiten erst einmal in beide Richtungen geforscht / Aufteilung
 
 
 
