@@ -1,3 +1,17 @@
+- Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc)?
+  - Eigenentwicklung bietet mehr Möglichkeiten, ist aber schwierig
+  - in beide Richtungen geforscht: Gökhan Eigenentwicklung, Leon/Luis Power BI
+  - für Eigenentwicklung fehlte know-how zu Technologien und Zeit
+  -> Wahl fiel auf PowerBI mit Add-ons für Suche und Karte
+- Daten als .csv
+  - Bearbeitung hauptsächlich in Excel
+
+
+Kommentar Luis: im Lastenheft steht:
+"Visualisierung der technischen Systemarchitektur / technische Implementierungsentscheidungen (z. B. cloudbasierter Technologien, Implementierung in Docker Container, Web-Site
+Implementierung)"
+Unsere systemarchitektur: Power BI. Website kam mal in betracht. Der rest steht alles schon in [Charakterisierung der Prozess- und Datenlogik​](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik). Ich glaube nicht dass wir hier großartig was hinschreiben sollten. Zur historischen Entscheidungsfindung sollte hier nicht viel rein meiner meinung nach, das kommt alles komprimiert ins fazit.
+----------
 ## Auswahl der Architektur
 
 - Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc)? 
