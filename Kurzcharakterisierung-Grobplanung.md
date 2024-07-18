@@ -1,4 +1,10 @@
-Folgende Meilensteine waren Teil des Projekts:
+## Anforderungen durch Prof. Kruse
+
+## Brainstorming: mögliche Themen für das Dashboard
+
+- Welches Thema? Politik, Migration, Verkehr, Fußball, Autos, Gesellschaftliche Themen, Diskutable Themen
+
+## Unsere Roadmap/Meilensteine zu Beginn des Projekts 
 
 - Brainstorming über das Thema des Projekts
 - Kick-Off und Debatte über gewählte Technologien und Entscheidung über verwendete Technologien
@@ -9,24 +15,21 @@ Folgende Meilensteine waren Teil des Projekts:
 - Abschließen der Dokumentation
 - Abschließen der Präsentation
 
-Entscheidungsfindung im Laufe des Projektes:
+## Projektsteuerung
 
-- Welches Thema? Politik, Migration, Verkehr, Fußball, Autos, Gesellschaftliche Themen, Diskutable Themen
-
-
-Als wir uns einig waren, welches Thema wir behandeln und welche Daten wir verarbeiten, konnte es mit der Informationsbeschaffung losgehen. Wir haben als erstes nach Daten-Repositories gesucht und (in Google) nach APIs gesucht, die unsere Anforderungen erfüllt. Wir haben uns verschiedene offizielle Datenbank angeschaut und durchsucht. Als wir die richtige Datenbank für unser Vorhaben gefunden haben, machten wir uns Gedanken über das weitere Vorgehen und erstellten eine Grobplanung:
-- Wie wollen wir die Daten darstellen?
-- Was will man den anderen zeigen?
-- Welche Fragen möchte man mit der Darstellung beantworten?
-- Welches „Wow“ möchte man beim Publikum auslösen?
-- usw.
-
-___
-- Gesteuert wurde das Projekt primär über Discord, mithilfe eines agilen Kanban-boards in GitHub Projects.
+- Gesteuert wurde das Projekt primär über Discord, mithilfe eines agilen Kanban-Boards in GitHub Projects.
 - Sprint-Meetings wurden in Discord veranstaltet, um gewisse Aufgabenpakete abzuarbeiten
 - Die Projektorganisation bestand aus 2 Teams:
 1. Implementierung & Projektleitung - Gökhan
 2. Brainstorming, Dokumentation & sonstiges Projektmanagement - Leon & Luis
 
-
 Über Besprechungen und Kanban haben wir uns gegenseitig auf dem neuesten Stand gehalten. Da Gökhan der einzige mit Power BI ist, hat dieser primär an den Daten und dem Aufbau des Dashboards gearbeitet, wobei Leon & Luis dazu Input gegeben haben, sich Metriken ausgedacht haben und währenddessen alles dokumentiert haben.
+
+## Kick-Off
+
+Als wir uns einig waren, welches Thema wir behandeln und welche Daten wir verarbeiten, konnte es mit der Informationsbeschaffung losgehen. Wir haben als erstes nach Daten-Repositories gesucht und (in Google und mithilfe von AI) nach APIs gesucht, die unsere Anforderungen erfüllt. Wir haben uns verschiedene offizielle Datenbank angeschaut und durchsucht. Als wir die richtige Datenbank für unser Vorhaben gefunden haben, machten wir uns Gedanken über das weitere Vorgehen und erstellten eine Grobplanung:
+- Wie wollen wir die Daten darstellen?
+- Was will man den anderen zeigen?
+- Welche Fragen möchte man mit der Darstellung beantworten?
+- Welches „Wow“ möchte man beim Publikum auslösen?
+- usw.
