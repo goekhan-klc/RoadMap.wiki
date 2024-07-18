@@ -8,7 +8,7 @@
 - Nach langer Suche und Durchforstung vieler Datenbanken, haben wir endlich die passenden Daten gefunden
 - Entpseudonymisierung der Daten (siehe beiliegende PDF
 
-## Experimentierphase
+## Entscheidungsfindung
 
 - Teilen der Daten und Beginn der "Experimentierphase"
 - Luis/Leon Power-BI und Gökhan eigene Web-App
@@ -17,11 +17,26 @@
 
 Nachdem Gökhan sich dort ein wenig versucht hatte und wir gemeinsam nochmal validiert haben, kamen wir zu dem Schluss, dass uns für eine eigene Web-App das Know-how und auch die Zeit fehlt. Zwar hatten einige schon Erfahrungen mit Python, aber bspw. nicht mit grafana, pandas, potlib oder auch mapbox.
 
-Nun fingen wir also alle 3 an uns mit Power-BI auseinanderzusetzen und probierten uns alle ein wenig rum. Zwischendurch brainstormten wir immer wieder, um noch weitere mögliche interessante Datenpunkte zu erschließen.
+## Arbeitsphase
 
-Als nächstes waren wir auf der Suche nach einem Add-on für Power-BI, welches Heatmaps schön und verständlich erstellen kann. Als wir dieses Tool gefunden hatten, mussten als nächstes die Daten daran angepasst werden.
+- Alle setzten sich nun mit Power-BI auseinander
+- Rumprobieren -> Was geht / Was geht nicht?
+- Zwischenzeitliche Treffen / Brainstormings / Austausch -> Was klappt / Was klappt nicht?
+-  Erschließung weiterer möglicher interessanter Datenpunkte
 
-Im nächsten Schritt wurden Schieberegler erstellt, welche der Datenkontrolle und Filtermöglichkeiten dienen. Zudem galt es die Intensität der Heatmap einstellbar zu machen, um die Leitfrage beantworten zu können, welches die "gefährlichste Straße" bzw. der "gefährlichste Verkehrspunkt" Deutschlands ist.
+### Visualisierung Heatmap
+
+- Suche nach passendem Add-on -> schöne und verständliche Darstellung Hauptmerkmale
+- Passendes Add-on gefunden
+- Anpassung der Daten
+
+### Schieberegler
+
+- Erstellung Schieberegler
+- -> Datenkontrolle und Filtermöglichkeiten
+- Einstellungsmöglichkeiten der Intensität der Heatmap
+- -> Dadurch Beantwortung der Leitfrage "Was ist die gefährlichste Straße bzw. der gefährlichste Verkehrspunkt Deutschlands?" möglich
+
 
 Nun galt es wieder der Arbeit innerhalb des Dashboards. Das Anzeigen einiger Meta-Informationen, wie zum Beispiel Unfallart, Tageszeit und Straßenverhältnisse wurden eingepflegt. Des Weiteren wurden visuelle Felder eingebaut, um die Informationen besser zu veranschaulichen. Zwischendurch probierten wir verschiedene Kombinationen von Metriken aus, um die für uns optimal passende herauszufiltern.
 
