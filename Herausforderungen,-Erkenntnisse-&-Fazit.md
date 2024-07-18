@@ -21,7 +21,7 @@
 - Unterschiedliche Arbeitszeiten -> Terminfindung schwierig
 - lecker Bierchen
 
-## Erkenntnisse die wir gesammelt haben
+## Erkenntnisse welche wir gesammelt haben
 
 - Meist nur lange genug Suchen und Nachdenken, um Lösung zu finden oder Workaround zu erschaffen -> Zeit einsetzen
 - Communication is Key -> Durch kleinere Absprachen und Sprint-Meetings haben wir uns gegenseitig abgeholt und auf den neuesten Stand gebracht; so konnten wir immer effizient weiterarbeiten und wussten, was der Stand der anderen ist
