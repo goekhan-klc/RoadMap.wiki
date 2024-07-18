@@ -19,4 +19,7 @@ Unfalldaten in Deutschland:
 - Neugierige
 - Leute, die Unfälle vermeiden wollen
 - eventuell die Verantwortlichen für Stadt-/Straßen-design / Straßenverkehrsamt
+- die Polizei & das Ordnungsamt
+- Städte (um Blitzer aufzustellen 😞)
+
 
