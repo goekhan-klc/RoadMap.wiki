@@ -1,12 +1,13 @@
 ## Auswahl der Architektur
 
-- Welche Technologie? Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc) -> Da Meinungsverschiedenheiten erst einmal in beide Richtungen geforscht / Aufteilung
+- Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc)? 
+- zunächst in beide Richtungen aufgeteilt geforscht
 
 ## Datenbeschaffung
 
 - Als erstes Problem, da meist nur Gesamtdaten ohne örtlichen Bezug
 - Nach langer Suche und Durchforstung vieler Datenbanken, haben wir endlich die passenden Daten gefunden
-- Entpseudonymisierung der Daten (siehe beiliegende PDF
+- Entpseudonymisierung der Daten (siehe beiliegende PDF)
 
 ## Entscheidungsfindung
 
@@ -14,6 +15,7 @@
 - Luis/Leon Power-BI und Gökhan eigene Web-App
 
 ### Entscheidung
+
 
 Nachdem Gökhan sich dort ein wenig versucht hatte und wir gemeinsam nochmal validiert haben, kamen wir zu dem Schluss, dass uns für eine eigene Web-App das Know-how und auch die Zeit fehlt. Zwar hatten einige schon Erfahrungen mit Python, aber bspw. nicht mit grafana, pandas, potlib oder auch mapbox.
 
