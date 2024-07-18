@@ -10,6 +10,10 @@
 ### Gen AI für Input
 - ChatGPT
 - Gemini
+### GitHub-Repositories
+- https://github.com/stefanw/verkehrsunfallstatistik
+- https://github.com/osmberlin/parkraum.osm-verkehrswende.org
+- https://github.com/das-menschy/verkehrsunfallstatistik_heatmap
 ## Kommunikation
 - Discord
 
@@ -24,8 +28,3 @@
 - Übersichtlicher und organisierter
 - Mit Zuweisungen
 - Wurde nachträglich gefüllt
-
-## GitHub-Repositories
-- https://github.com/stefanw/verkehrsunfallstatistik
-- https://github.com/osmberlin/parkraum.osm-verkehrswende.org
-- https://github.com/das-menschy/verkehrsunfallstatistik_heatmap
