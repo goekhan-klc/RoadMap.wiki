@@ -1,6 +1,7 @@
-Der nächste Punkt war der Auswahl der Architektur, wobei wir uns als erstes etwas uneinig waren. Wir konnten uns nicht festlegen auf Power BI oder eine Web-App-Darstellung. Aufgrund der Meinungsverschiedenheiten haben wir erstmal in beide Richtungen geforscht und uns etwas aufgeteilt.
+## Auswahl der Architektur
 
-- Welche Technologie? Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc)
+- Welche Technologie? Power BI oder Eigenentwicklung (Flask,Grafana,Pandas, Plotlib etc) - Da Meinungsverschiedenheiten erst einmal in beide Richtungen geforscht / Aufteilung
+
 
 
 Das nächste Problem kam auf uns zu: Die Datenbeschaffung. Es gab meist nur Gesamtdaten ohne örtlichen Bezug. Nach langer Suche und Durchforstung vieler Datenbanken, haben wir endlich die passenden Daten gefunden. Diese Daten mussten nun entpseudonymisiert werden (siehe beiliegende PDF).
