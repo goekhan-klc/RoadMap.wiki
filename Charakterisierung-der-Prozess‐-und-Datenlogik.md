@@ -38,7 +38,7 @@
 - Übersetzung pseudonymisierter Daten (z.B. Unfallkategorie von Zahl in Text), durch Hilfstabellen "entschlüsselt"
 - Teilweise Vereinheitlichung der Datentypen 
 - Bereinigung der Differenzen der Tabellenstruktur zwischen den Jahren
-- Gemeindeschlüssel-Problem -[> Das Gemeindeschlüssel-Problem](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik/_edit#das-gemeindeschl%C3%BCssel-problem)
+- Gemeindeschlüssel-Problem --[> Das Gemeindeschlüssel-Problem](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik/_edit#das-gemeindeschl%C3%BCssel-problem)
 
 ## Datenlogik & Relationen
 ![image](https://github.com/user-attachments/assets/5c57bf1c-7aa9-4774-82f6-c6b74693e7b3)
@@ -54,10 +54,10 @@
 - Diese Angabe spiegelt quasi den "Gemeindeschlüssel", eine Identifikationsmöglichkeit für Orte auf Bundesebene 
 - Zu weite Unterteilung, teilweise Suche auf Stadtteilebene -> viel zu fein
 - Zusätzlich Verfälschung der Daten, da Daten aus den Kreisen nur über Gemeinden suchbar wären
-(Beispiel: Ich suche nach Bocholt und erhalte dafür die Daten - nun suche ich nach Borken und merke, dass die Daten aus Bocholt fehlen, da Borken der Kreis von Bocholt ist)
+  - (Beispiel: Ich suche nach Bocholt und erhalte dafür die Daten - nun suche ich nach Borken und merke, dass die Daten aus Bocholt fehlen, da Borken der Kreis von Bocholt ist)
 ![image](https://github.com/user-attachments/assets/ab3549a1-3c1e-46b2-87b3-c7707402a7bd)
 
-- Das Ziel war also: über die Zusammenfassung des Gemeindeschlüssels auf eine fest Länge (Kreisebene) immer auf die Stadt oder den Kreis zu schließen.
+- Das Ziel war also: über die Zusammenfassung des Gemeindeschlüssels auf eine fest Länge (Kreisebene), also immer auf die Stadt oder den Kreis zu schließen.
   - Beschaffung einer Tabelle mit allen Gemeindeschüsseln
   - Kürzen der Schlüssel auf Kreisebene
   - Das selbe für die Schlüssel aus der Unfalltabelle: dort wurden ebenfalls die Schlüssel auf Kreiseben gekürzt
@@ -66,7 +66,7 @@
   - Format nicht in allen Tabellen gleich (Unfall-Tabelle = Zahl; Gemeindeschlüssel-Tabelle = Text)
   - Letztlich wurden ca. 6 Millionen Einzeloperationen durchgeführt, um das Matching möglich zu machen
   - Teilweise sehr lange Wartezeiten in Excel, da das alles sehr rechenintensiv war
-  - Größtes Problem: Ich musste eine Hilfsspalte anlegen, welche den Datentyp "Text" besaß, da ich die letzten 2 Ziffern des Gemeindeschlüssels kürzen wollte (geht nur als Text, da dort mit Zeichenketten gearbeitet wird). Als ich anschließend alles wieder als Zahl parsen wollte, hat Excel eine (mir unbekannte) Operation durchgeführt, in welcher quasi jede Zeile geparsed wurde (gemessen habe ich ca. 10 Sekunden für 100 Zeilen - sprich 33 Stunden Rechenzeit). Das war ein riesen Problem - doch nach langer Recherche fand ich heraus, dass Power BI diese Operation automatisch und in Echtzeit verarbeiten konnte. Daher konnte ich wie gewohnt fortfahren.
+  - Größtes Problem: Anlegen einer Hilfsspalte , welche den Datentyp "Text" besaß, da die letzten 2 Ziffern des Gemeindeschlüssels gekürzt werden mussten (geht nur als Text, da dort mit Zeichenketten gearbeitet wird). Als anschließend alles wieder als Zahl geparsed werden sollte, hat Excel eine (uns unbekannte) Operation durchgeführt, in welcher quasi jede Zeile geparsed wurde (gemessen wurden ca. 10 Sekunden für 100 Zeilen - sprich 33 Stunden Rechenzeit). Das war logischerweise ein riesen Problem - doch nach langer Recherche fanden wir heraus, dass Power-BI diese Operation automatisch und in Echtzeit verarbeiten konnte. Daher konnten wir letztendlich wie gewohnt fortfahren.
 
 - Gemeindeverzeichnis
 ![image](https://github.com/goekhan-klc/RoadMap/assets/20610774/aa4107e4-b282-4ae3-ad71-d4c701101a28)
@@ -75,6 +75,10 @@
 ![image](https://github.com/goekhan-klc/RoadMap/assets/20610774/b7f2acae-3afb-4984-b1b9-0f3125664de8)
 
 ## Entscheidungen bezüglich der Prozess- und Datenlogik
-- Welche Datenquelle verwenden wir? Statistikportal der Länder oder Statistisches Bundesamt? Wie ist jeweils die Datenqualität?
-- Excel oder CSV? CSV Dateien hatten eingeschränkte Transfomations-Möglichkeiten, Excel-Dateien aber sehr große Dateigrößen, daher CSV (Ausgangsformat) -> Excel (Konsolidieren & Transformieren) -> CSV (Größe & Rechenaufwand reduzieren)
-- Datenbank oder Datei? Ausgangsformat waren CSV-Dateien, daher wäre es sinnlos gewesen, über eine Millionen Einträge in eine Datenbank zu friemeln. natürlich wären Datenbank-Operationen, z.B. in SQL angenehmer und kontrollierter gewesen, aber letztlich konnte man in Excel auch ganz gut experimentieren
+- Welche Datenquelle verwenden wir? 
+  - Statistikportal der Länder oder Statistisches Bundesamt? 
+  - Wie ist jeweils die Datenqualität?
+- Excel oder CSV? 
+  - CSV Dateien hatten eingeschränkte Transformationsmöglichkeiten, Excel-Dateien aber sehr große Dateigrößen, daher CSV (Ausgangsformat) -> Excel (Konsolidieren & Transformieren) -> CSV (Größe & Rechenaufwand reduzieren)
+- Datenbank oder Datei? 
+  - Ausgangsformat waren CSV-Dateien, daher wäre es sinnlos gewesen, über eine Millionen Einträge in eine Datenbank zu friemeln. Natürlich wären Datenbank-Operationen, z.B. in SQL angenehmer und kontrollierter gewesen, aber letztlich konnte man in Excel auch ganz gut experimentieren
