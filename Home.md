@@ -1,4 +1,4 @@
-### [➤ Anforderungen durch Prof. Kruse](https://github.com/goekhan-klc/RoadMap/wiki/Anforderungen-Prof-Kruse)
+### [➤ Anforderungen von Prof. Kruse](https://github.com/goekhan-klc/RoadMap/wiki/Anforderungen-von-Prof.-Kruse)
 
 <br />
 
