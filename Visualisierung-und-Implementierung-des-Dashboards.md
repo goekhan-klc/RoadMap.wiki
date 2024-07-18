@@ -6,7 +6,7 @@
 ### Welcome - Einstiegsbild mit Verlinkungen und Erläuterungen
 
 ### RoadMap - Die Kartenansicht und Filteroptionen
-- Heatmap mittels Mapbox-Plugin
+- Heatmap mittels Mapbox-Plugin & Mapbox-API-Key
   - Suche nach Orten
   - Live-Verkehrssituation
   - Radius: Dicke der Einziechnung pro Datenpunkt
