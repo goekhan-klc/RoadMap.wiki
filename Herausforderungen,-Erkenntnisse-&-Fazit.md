@@ -29,3 +29,8 @@
 
 
 ## Allgemeines Fazit des Projektteams
+
+- Start war etwas holprig; gemeinsame Absprachen und Diskussionen haben uns auf Kurs gehalten
+- Zeitprobleme haben uns fast eingeholt und sorgten am Ende für ein wenig Stress
+- Neue Erkenntnisse geschlossen und mehr Knowledge im Bereich Power-BI
+- Gutes Projekt; wir sind zufrieden mit dem, was wir zusammen erreicht haben und wir finden die Ergebnisse selbst sehr interessant
