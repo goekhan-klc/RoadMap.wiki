@@ -1,15 +1,12 @@
 ## Datenquellen
 
-- https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
-- https://www-genesis.destatis.de/genesis/online?sequenz=statistikTabellen&selectionname=46241#abreadcrumb
-- https://www-genesis.destatis.de/genesis//online?operation=table&code=46241-0006&bypass=true&levelindex=0&levelid=1718349020886#abreadcrumb
 - https://unfallatlas.statistikportal.de/
+- https://www.regionalstatistik.de/genesis/online?operation=previous&levelindex=1&step=0&titel=Tabellenaufbau&levelid=1721326657863&levelid=1721326563837#astructure
 
 ## Datenstruktur
 ![image](https://github.com/user-attachments/assets/def706c7-4b78-4419-a8d2-915f0f046b2d)
 - Ortsdaten
   - Geografische Koordinaten
-  - Linref-Koordinaten (nicht von Power BI unterstützt)
   - Land-Code
   - Regierungsbezirk-Code
   - Kreis-Code
