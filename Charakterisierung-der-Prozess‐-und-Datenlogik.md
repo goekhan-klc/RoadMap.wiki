@@ -23,21 +23,22 @@
   - Lichtverhältnisse
   - Straßenzustand
 - Unfallteilnehmen
-  - true-false-Werte, weche Arten von Verkehrsteilnehmern beteiligt sind
+  - true-false-Werte, welche Arten von Verkehrsteilnehmern beteiligt sind
 - Gemeindeschlüssel -> Kreis-Schlüssel
 
 ## Konsolidierung
 - Daten für die Jahr 2016-2023 sind verfügbar
-- Daten wurden erst ab 2019 in allen Bundesländern gesammelt (davor nur teilweise und unvollständig)
-- Excel hat ab 1,2 Millionen Zeilen Probleme bei der Verarbeitung gemeldet - daher wurde 2019 ebenfalls entfernt. Übrig blieben 2020-2023 (2023 war 2 Wochen vor Abgabe verfügbar, daher war es nicht von Anfang an dabei)
+- Daten wurden erst ab 2019 in allen Bundesländern gesammelt (davor nur teilweise und unvollständig), daher 2016-2018 nicht verwendbar
+- Excel hat ab 1,2 Millionen Zeilen Probleme bei der Verarbeitung gemeldet - daher wurde 2019 ebenfalls entfernt. 
+- Übrig blieben 2020-2023 (2023 war 2 Wochen vor Abgabe verfügbar, daher war es nicht von Anfang an dabei)
 - Aufgrund der großen Datenmenge gab es teils lange Verarbeitungszeiten in Excel
 - Letztlich war das Ergebnis eine große Tabelle mit Daten aus den Jahren 2020 bis 2023 
 
 ## Transformation
-- Pseudonymisierte Daten übersetzen (z.B. Unfallkategorie von Zahl in Text), durch Hilfstabellen "entschlüsselt"
-- Datentypen vereinheitlicht
-- Differenzen der Tabellenstruktur zwischen den Jahren bereinigt
-- Gemeindeschlüssel-Problem -> [> Das Gemeindeschlüssel-Problem](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik/_edit#das-gemeindeschl%C3%BCssel-problem)
+- Übersetzung pseudonymisierter Daten (z.B. Unfallkategorie von Zahl in Text), durch Hilfstabellen "entschlüsselt"
+- Teilweise Vereinheitlichung der Datentypen 
+- Bereinigung der Differenzen der Tabellenstruktur zwischen den Jahren
+- Gemeindeschlüssel-Problem -[> Das Gemeindeschlüssel-Problem](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik/_edit#das-gemeindeschl%C3%BCssel-problem)
 
 ## Datenlogik & Relationen
 ![image](https://github.com/user-attachments/assets/5c57bf1c-7aa9-4774-82f6-c6b74693e7b3)
