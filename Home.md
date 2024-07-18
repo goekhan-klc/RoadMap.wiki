@@ -12,7 +12,7 @@
 
 [➤ Charakterisierung der Prozess- und Datenlogik​](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik)
 
-[➤ Implementierung des Dashboards​](https://github.com/goekhan-klc/RoadMap/wiki/Visualisierung-und-Implementierung-des-Dashboards)
+[➤ Visualisierung und Implementierung des Dashboards​](https://github.com/goekhan-klc/RoadMap/wiki/Visualisierung-und-Implementierung-des-Dashboards)
 
 <br />
 
