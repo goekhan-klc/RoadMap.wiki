@@ -63,6 +63,12 @@
   - Teilweise sehr lange Wartezeiten in Excel, da das alles sehr rechenintensiv war
   - Größtes Problem: Ich musste eine Hilfsspalte anlegen, welche den Datentyp "Text" besaß, da ich die letzten 2 Ziffern des Gemeindeschlüssels kürzen wollte (geht nur als Text, da dort mit Zeichenketten gearbeitet wird). Als ich anschließend alles wieder als Zahl parsen wollte, hat Excel eine (mir unbekannte) Operation durchgeführt, in welcher quasi jede Zeile geparsed wurde (gemessen habe ich ca. 10 Sekunden für 100 Zeilen - sprich 33 Stunden Rechenzeit). Das war ein riesen Problem - doch nach langer Recherche fand ich heraus, dass Power BI diese Operation automatisch und in Echtzeit verarbeiten konnte. Daher konnte ich wie gewohnt fortfahren.
 
+- Gemeindeverzeichnis
+![image](https://github.com/goekhan-klc/RoadMap/assets/20610774/aa4107e4-b282-4ae3-ad71-d4c701101a28)
+
+- Datenschnitt / Zuordnung zu Städten
+![image](https://github.com/goekhan-klc/RoadMap/assets/20610774/b7f2acae-3afb-4984-b1b9-0f3125664de8)
+
 ## Entscheidungen bezüglich der Prozess- und Datenlogik
 - Welche Datenquelle verwenden wir? Statistikportal der Länder oder Statistisches Bundesamt? Wie ist jeweils die Datenqualität?
 - Excel oder CSV? CSV Dateien hatten eingeschränkte Transfomations-Möglichkeiten, Excel-Dateien aber sehr große Dateigrößen, daher CSV (Ausgangsformat) -> Excel (Konsolidieren & Transformieren) -> CSV (Größe & Rechenaufwand reduzieren)
