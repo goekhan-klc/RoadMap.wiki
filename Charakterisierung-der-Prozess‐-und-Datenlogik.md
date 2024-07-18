@@ -18,8 +18,8 @@
   - Wochentag
   - (Kein Tag!)
 - Unfallverhältnisse
-  - Unfallart
-  - Unfalltyp1 (Unterschied zu Unfallart?)
+  - Unfallart (Art der Kollision)
+  - Unfalltyp (Unfallursache)
   - Lichtverhältnisse
   - Straßenzustand
 - Unfallteilnehmen
