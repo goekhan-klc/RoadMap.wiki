@@ -1,6 +1,9 @@
+## Erstes Mockup
+![image](https://github.com/user-attachments/assets/149b16b4-ef2b-476e-8a33-6baaa93808b4)
+
 ## Aufbau über die Zeit
 
--Also der Aufbau hat sich über die Zeit sehr stark verändert
+- Also der Aufbau hat sich über die Zeit sehr stark verändert
 - dabei hatten wir zu anfangs alles auf einer Übersichtsseite und später alles deutlich strukturierter (vor allem nach Art des Informationsgehalts)
 - Welcome - Einstiegsbild mit Verlinkungen und Erläuterungen
 - RoadMap - Die Kartenansicht und Filteroptionen
