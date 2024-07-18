@@ -1,3 +1,24 @@
+## Abgebildeter Realitätsabschnitt
+Unfalldaten in Deutschland:
+- Zeit
+- Ort
+- Art
+
+## Abgedeckte Fragestellungen
+- Welche(r) Ort/Kreis/Straße ist am gefährlichsten/sichersten?
+- Welcher Wochentag/Monat ist am gefährlichsten/sichersten?
+- Wie gefährlich ist Ort XY im Vergleich zu anderen Orten?
+- Welchen Anteil machen die Verschiedenen Unfallarten aus?
+  - An verschiedenen Orten
+  - In verschiedenen Zeiten
+- Korreliert Temperatur/Monat/Wochentag/... mit Unfällen?
+
+## Zielgruppe
+- Neugierige
+- Leute, die Unfälle vermeiden wollen
+- evt. Verantwortliche für Stadt-/Straßen-design
+
+----------
 ## Anforderungen durch Prof. Kruse
 
 ## Brainstorming: mögliche Themen für das Dashboard
