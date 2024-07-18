@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/33d3f216-f46f-45a6-adc5-0cd15525451b)
+![image](https://github.com/user-attachments/assets/2a33c8db-5adb-4a89-aa41-8dafa7c23eea)
 
 ## Auswahl der Architektur
 
