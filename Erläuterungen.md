@@ -1,4 +1,4 @@
-### Gemeindeschlüssel herleiten
+### Aufbau des Gemeindeschlüssels
 ![image](https://github.com/goekhan-klc/RoadMap/assets/20610774/46aab907-7115-4d21-9488-0faf1eff7bc2)
 
 ### Gemeindeverzeichnis
