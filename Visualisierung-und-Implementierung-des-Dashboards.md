@@ -63,7 +63,9 @@
 ![image](https://github.com/user-attachments/assets/4a7a0a27-9d87-4666-95ab-c772d57dccb5)
 
 ### Chat - ggf. noch ein Chat um mit den Daten zu interagieren (optional nach aufwand)
-
+- Erstellen von Synonymen für die jeweiligen Tabellen und Bezeichnungen
+- Training des Q&A-Modells 
+- Leider alles auf englisch
 
 ### Visualisierung Heatmap
 
