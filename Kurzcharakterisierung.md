@@ -8,7 +8,7 @@ Unfalldaten in Deutschland:
 
 ## Abgedeckte Fragestellungen
 - Welche(r) Ort/Kreis/Straße ist am gefährlichsten/sichersten?
-- Welcher Wochentag/Monat ist am gefährlichsten/sichersten?
+- Welcher Wochentag/Monat/Uhrzeit ist am gefährlichsten/sichersten?
 - Wie gefährlich ist Ort XY im Vergleich zu anderen Orten?
 - Welchen Anteil machen die Verschiedenen Unfallarten aus?
   - An verschiedenen Orten
