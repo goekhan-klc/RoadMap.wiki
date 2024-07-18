@@ -1,3 +1,10 @@
+## Datenquellen
+
+- https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
+- https://www-genesis.destatis.de/genesis/online?sequenz=statistikTabellen&selectionname=46241#abreadcrumb
+- https://www-genesis.destatis.de/genesis//online?operation=table&code=46241-0006&bypass=true&levelindex=0&levelid=1718349020886#abreadcrumb
+- https://unfallatlas.statistikportal.de/
+
 ## Datenstruktur
 ![image](https://github.com/user-attachments/assets/def706c7-4b78-4419-a8d2-915f0f046b2d)
 - Ortsdaten
@@ -22,13 +29,6 @@
   - true-false-Werte, weche Arten von Verkehrsteilnehmern beteiligt sind
 - Gemeindeschlüssel -> Kreis-Schlüssel
 
-## Datenquellen
-
-- https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Verkehrsunfaelle/_inhalt.html
-- https://www-genesis.destatis.de/genesis/online?sequenz=statistikTabellen&selectionname=46241#abreadcrumb
-- https://www-genesis.destatis.de/genesis//online?operation=table&code=46241-0006&bypass=true&levelindex=0&levelid=1718349020886#abreadcrumb
-- https://unfallatlas.statistikportal.de/
-
 ## Konsolidierung
 - Daten für die Jahr 2016-2023 sind verfügbar
 - Daten wurden erst ab 2019 in allen Bundesländern gesammelt (davor nur teilweise und unvollständig)
@@ -42,9 +42,11 @@
 - Differenzen der Tabellenstruktur zwischen den Jahren bereinigt
 - Gemeindeschlüssel-Problem -> [> Das Gemeindeschlüssel-Problem](https://github.com/goekhan-klc/RoadMap/wiki/Charakterisierung-der-Prozess%E2%80%90-und-Datenlogik/_edit#das-gemeindeschl%C3%BCssel-problem)
 
-## Datenlogik
-- Im Dashboard: Relation der Unfalldaten zu Wetterdaten
-- Relationen:
+## Datenlogik & Relationen
+![image](https://github.com/user-attachments/assets/5c57bf1c-7aa9-4774-82f6-c6b74693e7b3)
+
+- den Parameter "Jahr" als einheitliche Vergleichsgrundlage zwischen den Sichten
+
 
 ## Das Gemeindeschlüssel-Problem
 ### Problem: 
