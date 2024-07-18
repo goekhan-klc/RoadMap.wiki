@@ -2,6 +2,7 @@
 
 - https://unfallatlas.statistikportal.de/
 - https://www.regionalstatistik.de/genesis/online?operation=previous&levelindex=1&step=0&titel=Tabellenaufbau&levelid=1721326657863&levelid=1721326563837#astructure
+- Eigene Tabelle gebaut (für die Temperaturen, Daten aus https://www.wetterkontor.de/)
 
 ## Datenstruktur
 ![image](https://github.com/user-attachments/assets/ee2cbb88-fc2e-431a-bddc-940a920b5007)
