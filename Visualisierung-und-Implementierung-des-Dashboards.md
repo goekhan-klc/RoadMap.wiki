@@ -5,6 +5,8 @@
 
 ### Welcome - Einstiegsbild mit Verlinkungen und Erläuterungen
 
+![image](https://github.com/user-attachments/assets/18728d26-d6c8-4663-824b-dce80c7c0e85)
+
 ### RoadMap - Die Kartenansicht und Filteroptionen
 - Heatmap mittels Mapbox-Plugin & Mapbox-API-Key
   - Suche nach Orten
@@ -34,7 +36,7 @@
   - Angefahrene Menschen
   - Verkehrstote
 
-![image](https://github.com/user-attachments/assets/e9e8ec6c-d5e0-42b3-981d-06dad8258695)
+![image](https://github.com/user-attachments/assets/d4d9432e-167a-4232-94f7-2aaf7250cef2)
 
 ### DaytimeGraph - einige Metriken und Graphen zum Zeitpunkt des Unfalls
 - Graph zeigt Anzahl der Unfälle nach Uhrzeit an
@@ -43,14 +45,14 @@
   - Stundenbereich ist auswählbar
 - Anteil der Unfälle nach Tageszeitpunkt
 
-![image](https://github.com/user-attachments/assets/37585460-994e-4d93-9a84-c78bf93480b5)
+![image](https://github.com/user-attachments/assets/5dc07a66-bfa9-4d94-89e2-6dc2c600cbc8)
 
 ### WeatherGraph - einige Metriken und Graphen zum Wetter des Unfallzeitpunkts
 - Anteil der Verkehrsteilnehmer nach Wetterbedingung
   - Skalierbar
 - Anzahl der Unfälle nach Durchschnittstemperatur des Monats
 
-![image](https://github.com/user-attachments/assets/4ccef436-a6b3-40c2-96f5-73e3a6650061)
+![image](https://github.com/user-attachments/assets/40ae9824-e4bb-4ffc-8ba4-fa2507fe7254)
 
 ### SafetyGraph - einige Metriken auf Fragen bezogen zur Sicherheit von Städten, Unfallhäufigkeiten, Folgen und Ursachen von Unfällen
 - Anzahl und Anteil der Unfälle der Städte/Kreisfreier Städte/Stadtstaaten
@@ -60,7 +62,7 @@
   - Tod
 - Veränderung der Verkehrstoten nach Jahr
 
-![image](https://github.com/user-attachments/assets/4a7a0a27-9d87-4666-95ab-c772d57dccb5)
+![image](https://github.com/user-attachments/assets/cd2717b9-06e7-4abe-a162-df156f510321)
 
 ### Chat - ggf. noch ein Chat um mit den Daten zu interagieren (optional nach Aufwand)
 - Erstellen von Synonymen für die jeweiligen Tabellen und Bezeichnungen
