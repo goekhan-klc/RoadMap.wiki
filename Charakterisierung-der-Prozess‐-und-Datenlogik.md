@@ -16,11 +16,12 @@
   - Monat
   - Stunde
   - Wochentag
-  - (Kein Tag!)
+  - (Kein Tag oder genauere Zeitangaben!)
 - Unfallverhältnisse
   - Unfallart (Art der Kollision, Unfallursache)
   - Lichtverhältnisse
   - Straßenzustand
+  - Personenschaden
 - Unfallteilnehmen
   - true-false-Werte, welche Arten von Verkehrsteilnehmern beteiligt sind
 - Gemeindeschlüssel -> Kreis-Schlüssel
