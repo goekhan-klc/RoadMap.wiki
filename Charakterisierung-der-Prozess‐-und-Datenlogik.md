@@ -4,7 +4,7 @@
 - https://www.regionalstatistik.de/genesis/online?operation=previous&levelindex=1&step=0&titel=Tabellenaufbau&levelid=1721326657863&levelid=1721326563837#astructure
 
 ## Datenstruktur
-![image](https://github.com/user-attachments/assets/def706c7-4b78-4419-a8d2-915f0f046b2d)
+![image](https://github.com/user-attachments/assets/ee2cbb88-fc2e-431a-bddc-940a920b5007)
 - Ortsdaten
   - Geografische Koordinaten
   - Land-Code
