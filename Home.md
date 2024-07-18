@@ -1,4 +1,4 @@
-- [Kurzcharakterisierung / Grobplanung​](https://github.com/goekhan-klc/RoadMap/wiki/Kurzcharakterisierung-Grobplanung)
+- [Kurzcharakterisierung​](https://github.com/goekhan-klc/RoadMap/wiki/Kurzcharakterisierung)
 
 - [Visualisierung der Systemarchitektur​](https://github.com/goekhan-klc/RoadMap/wiki/Visualisierung-der-Systemarchitektur)
 
