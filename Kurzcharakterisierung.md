@@ -18,8 +18,5 @@ Unfalldaten in Deutschland:
 ## Zielgruppe
 - Neugierige
 - Leute, die Unfälle vermeiden wollen
-- evt. Verantwortliche für Stadt-/Straßen-design
+- eventuell die Verantwortlichen für Stadt-/Straßen-design / Straßenverkehrsamt
 
-Kommentar Luis: Ich denke das obige trifft mehr auf die Anforderungen aus dem Lastenheft zu, bleibt recht kurz und verschafft einen Überblick, weckt interesse. Der teil unten doppelt sich mit anderen Aspekten und schwierige entscheidungen solten meiner meinung nach ins fazit
-----------
-## Anforderungen durch Prof. Kruse
