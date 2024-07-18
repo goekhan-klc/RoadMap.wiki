@@ -3,7 +3,8 @@
 - Map-Plugin (Inklusive MapBox-API)
 - Search-Plugin
 ### Webquellen
-- .csv dateien
+- Hauptdaten: .csv Dateien
+- Nebendaten/Legenden: .txt Dateien?
 ### Datenkonsolidierung und Manipulation
 - Microsoft Excel
 - Power Query 
