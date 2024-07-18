@@ -37,7 +37,17 @@ Nachdem Gökhan sich dort ein wenig versucht hatte und wir gemeinsam nochmal val
 - Einstellungsmöglichkeiten der Intensität der Heatmap
 - -> Dadurch Beantwortung der Leitfrage "Was ist die gefährlichste Straße bzw. der gefährlichste Verkehrspunkt Deutschlands?" möglich
 
+### Darstellung der Informationen
 
-Nun galt es wieder der Arbeit innerhalb des Dashboards. Das Anzeigen einiger Meta-Informationen, wie zum Beispiel Unfallart, Tageszeit und Straßenverhältnisse wurden eingepflegt. Des Weiteren wurden visuelle Felder eingebaut, um die Informationen besser zu veranschaulichen. Zwischendurch probierten wir verschiedene Kombinationen von Metriken aus, um die für uns optimal passende herauszufiltern.
+- Arbeit innerhalb des Dashboards
+- Anzeigen der Meta-Informationen
+- -> Unfallart
+- -> Tageszeit
+- -> Straßenverhältnisse
+- Einbindung visueller Felder (bessere Veranschaulichung der Informationen)
+- Ausprobieren verschiedener Kombinationen von Metriken, um die für uns optimal passende herauszufiltern
 
-Letztlich wurde die Detailseite mit Suchfunktion für Städte eingefügt. Dort kann man sich Informationen zu z.B. seiner Stadt anzeigen lassen.
+### Detailseite
+
+- Erstellung Detailseite
+- Einbindung Suchfunktion für Städte, um sich Informationen einer bestimmten Stadt anzeigen zu lassen
