@@ -8,6 +8,8 @@
 
 Über Besprechungen und Kanban haben wir uns gegenseitig auf dem neuesten Stand gehalten. Da Gökhan der Einzige mit Power BI ist, hat dieser primär an den Daten und dem Aufbau des Dashboards gearbeitet, wobei Leon & Luis dazu Input gegeben haben, sich Metriken ausgedacht haben und währenddessen alles dokumentiert haben.
 
+## Herausforderungen
+
 ### Datenbeschaffung
 - Suche nach APIs und Daten-Respositories per Google und AI
 - verschiedene, teils schlecht dokumentierte Quellen gefunden
